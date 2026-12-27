@@ -1,0 +1,4 @@
+paysim.csv
+__pycache__/
+*.pyc
+secondlock_model.txt
